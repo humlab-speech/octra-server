@@ -1,0 +1,6 @@
+.env
+.vscode
+API examples
+node_modules
+octra-2-client-deployment
+
